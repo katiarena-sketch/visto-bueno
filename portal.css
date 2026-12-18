@@ -82,3 +82,21 @@ dialog::backdrop{background:#091e3ca6;backdrop-filter:blur(4px)}
 @media(max-width:950px){.cycle{flex-direction:column;align-items:flex-start;gap:11px;padding-bottom:17px;margin-bottom:17px}.cycle p{max-width:710px}.rows .partial{margin:5px 0 0}.reviewTop time{line-height:1.4}}
 @media(max-width:650px){.periods{align-self:stretch}.periods button{font-size:.84rem;flex:1;padding:0 3px;gap:6px}.cycle p{font-size:.82rem}.pageTitle{margin-bottom:15px}.pageTitle h1{font-size:clamp(1.5rem,6.7vw,2.1rem)}.cycle{gap:10px;padding-bottom:14px;margin-bottom:14px}.thumbstrip:has(:nth-child(6)){gap:6px}.thumbstrip:has(:nth-child(6)) .thumb{width:min(12vw,46px)}.rows .partial{margin:-7px 0 15px}.reviewTop{flex-wrap:wrap;row-gap:6px}.reviewTop time{font-size:.8rem}.outsideLog{padding:16px}}
 @media(max-width:385px){.periods button{font-size:.76rem;gap:4px}.periods button b{min-width:19px;font-size:.7rem;padding:4px}.pageTitle .progress{width:103px}.infoTop .badge{font-size:.75rem}}
+
+.academicSchedule section{margin:0 0 24px}
+.academicSchedule h2{font-size:1.13rem;margin:10px 0;color:var(--navy)}
+.academicSchedule h2::first-letter{text-transform:uppercase}
+.academicSchedule .agendaPost time{width:62px;font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums}
+.academicSchedule .agendaPost:hover{border-color:var(--navy)}
+.academicTitle{flex-wrap:wrap}
+@media(max-width:1000px){.cycle{flex-direction:column;align-items:flex-start;gap:12px}}
+@media(max-width:740px){
+ .periods{width:100%;display:grid;grid-template-columns:1fr 1fr}
+ .periods button{padding:0 3px;gap:5px;font-size:clamp(.73rem,3.45vw,.88rem)}
+ .periods button:last-child{grid-column:1/-1}
+ .academicTitle h1{font-size:clamp(1.35rem,5.45vw,1.85rem)}
+ .academicTitle .progress{width:100%;max-width:none}
+ .academicSchedule .agendaPost{gap:8px;padding:12px 9px}
+ .academicSchedule .agendaPost time{font-size:.83rem;width:43px}
+ .academicSchedule .agendaPost b{font-size:.86rem}
+}
